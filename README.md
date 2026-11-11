@@ -10,6 +10,12 @@ Pensado para reuniones, clases, demostraciones y soporte: en vez de volver a
 ver una hora de video para encontrar "la parte donde explicaron X", saltas
 directo ahi.
 
+| Reproductor con subtitulos y marcas | Transcripcion y checkpoints |
+|---|---|
+| ![Reproductor con subtitulos y la marca de un checkpoint en la barra](capturas/reproductor.png) | ![Lista de checkpoints con miniatura y transcripcion sincronizada con el video](capturas/transcripcion.png) |
+| **Grabar** | **Buscar por lo que se dijo** |
+| ![Opciones de grabacion: pantalla, camara, microfono y calidad](capturas/grabar.png) | ![Busqueda en Mis grabaciones que encuentra frases dichas en los videos](capturas/biblioteca.png) |
+
 ## Descargar
 
 **[⬇ Descargar la ultima version](../../releases/latest)** (archivo
