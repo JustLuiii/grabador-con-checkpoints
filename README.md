@@ -2,6 +2,8 @@
 
 # Checkpoint
 
+[English](README.en.md) · **Español**
+
 Graba tu pantalla, tu camara o ambas en Windows, y **marca los momentos
 importantes mientras grabas** con un atajo de teclado, sin detener la
 grabacion. Despues, el reproductor te lleva directo a cada momento, convierte
@@ -27,7 +29,8 @@ Requisitos: **Windows 10 o 11 de 64 bits**.
 
 ## Instalar
 
-1. Abre el archivo descargado.
+1. Abre el archivo descargado y elige el idioma: **Español** o English. La
+   app arranca en ese idioma, y despues puedes cambiarlo en ⚙.
 2. Como la app todavia no esta firmada digitalmente, Windows puede mostrar
    **"Windows protegio su PC"**. Pulsa **"Mas informacion"** y despues
    **"Ejecutar de todas formas"**.
@@ -95,7 +98,8 @@ nombre, etiquetas, checkpoints y **lo que se dijo**. Al abrir un video:
 ### 4. Transcribir lo que se dijo
 
 En el reproductor, **"📝 Transcribir"** convierte el audio del video en
-texto con sus tiempos:
+texto con sus tiempos. Funciona con espanol, ingles y muchos otros idiomas
+(detecta solo en cual se habla):
 
 - **Alta precision** (recomendada): calidad parecida a la de las
   grabaciones de Teams, incluso con ruido de fondo. Tarda mas.
