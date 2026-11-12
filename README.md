@@ -1,4 +1,6 @@
-# Grabador con Checkpoints
+<img src="capturas/icono.png" alt="Icono de Checkpoint: una bandera clavada en una barra de progreso" width="96" align="right">
+
+# Checkpoint
 
 Graba tu pantalla, tu camara o ambas en Windows, y **marca los momentos
 importantes mientras grabas** con un atajo de teclado, sin detener la
@@ -19,7 +21,7 @@ directo ahi.
 ## Descargar
 
 **[⬇ Descargar la ultima version](../../releases/latest)** (archivo
-`Grabador con Checkpoints Setup <version>.exe`, ~105 MB).
+`Checkpoint-Setup-<version>.exe`, ~105 MB).
 
 Requisitos: **Windows 10 o 11 de 64 bits**.
 
@@ -30,6 +32,10 @@ Requisitos: **Windows 10 o 11 de 64 bits**.
    **"Windows protegio su PC"**. Pulsa **"Mas informacion"** y despues
    **"Ejecutar de todas formas"**.
 3. Elige la carpeta de instalacion (o deja la que propone) y termina.
+   Si ya tenias una version anterior (antes se llamaba **"Grabador con
+   Checkpoints"**), la nueva la reemplaza y tus grabaciones, checkpoints y
+   ajustes se conservan. Si despues ves las dos en **Configuracion de Windows →
+   Aplicaciones**, desinstala la de nombre viejo: no borra tus grabaciones.
 4. Abrela desde el acceso directo del **escritorio** o del **menu Inicio**.
 
 Algunos antivirus revisan con mas cuidado las apps sin firma digital. Si el
