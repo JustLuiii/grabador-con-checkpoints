@@ -45,6 +45,14 @@ eliges que pantalla o que ventana grabar (por ejemplo, solo la ventana de
 Teams). La app **no aparece en el video**, y un **panel flotante** pequeno te
 deja pausar, detener y marcar momentos.
 
+### Mostrar la app al compartir pantalla
+
+Para que no salga en tus grabaciones, la app tampoco se ve cuando compartes
+pantalla en Discord, Teams u OBS. Si quieres mostrarsela a alguien, pulsa
+**📺** (arriba a la derecha) para activar el **modo presentacion**. Mientras
+esta activo veras un aviso: si grabas tu pantalla completa, la app tambien
+saldra en el video. Al cerrar y volver a abrir la app, vuelve a estar oculta.
+
 ### 2. Marcar momentos (checkpoints)
 
 Mientras grabas, aunque la app este minimizada:
