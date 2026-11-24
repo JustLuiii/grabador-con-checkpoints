@@ -55,6 +55,10 @@ recording"** you choose which screen or which window to record (for example,
 just the Teams window). The app **does not show up in the video**, and a small
 **floating panel** lets you pause, stop and mark moments.
 
+If you picked the wrong screen or want to show something else, click **"⇄
+Switch screen or window"** (or **⇄** on the floating panel): the recording
+keeps going without a cut.
+
 ### 2. Mark moments (checkpoints)
 
 While recording, even if the app is minimized:
@@ -78,7 +82,8 @@ up in the video. When you close and reopen the app, it is hidden again.
 ### 3. Play
 
 The **Play** tab lists all your recordings, with a search box for names, tags,
-checkpoints and **what was said**. When you open a video:
+checkpoints and **what was said**. Use **📌** to pin the ones you use most to
+the top, and **drag** them to put them in any order. When you open a video:
 
 - Checkpoints show up as **markers on the progress bar** (like on YouTube),
   with their title and a thumbnail.

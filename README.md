@@ -54,6 +54,10 @@ eliges que pantalla o que ventana grabar (por ejemplo, solo la ventana de
 Teams). La app **no aparece en el video**, y un **panel flotante** pequeno te
 deja pausar, detener y marcar momentos.
 
+Si te equivocaste de pantalla o quieres mostrar otra cosa, pulsa **"⇄ Cambiar
+pantalla o ventana"** (o **⇄** en el panel flotante): la grabacion sigue sin
+cortarse.
+
 ### Mostrar la app al compartir pantalla
 
 Para que no salga en tus grabaciones, la app tampoco se ve cuando compartes
@@ -77,7 +81,8 @@ escribir. Los atajos se pueden cambiar en ⚙.
 ### 3. Reproducir
 
 En la pestana **Reproducir** estan todas tus grabaciones, con un buscador por
-nombre, etiquetas, checkpoints y **lo que se dijo**. Al abrir un video:
+nombre, etiquetas, checkpoints y **lo que se dijo**. Con **📌** fijas las que
+mas usas arriba, y puedes ordenarlas **arrastrandolas**. Al abrir un video:
 
 - Los checkpoints aparecen como **marcas en la barra de progreso** (como en
   YouTube), con su titulo y una miniatura.
